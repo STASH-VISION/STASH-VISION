@@ -1,0 +1,29 @@
+STASH VISION License
+
+Copyright (c) 2026 STASH VISION. All rights reserved.
+
+STASH VISION ("the App") is proprietary freeware. Its source code is not
+publicly available.
+
+You may:
+- download, install and use the App free of charge, on any number of your
+  own devices, for personal, non-commercial use;
+- share links to the official download page:
+  https://github.com/STASH-VISION/STASH-VISION/releases
+
+Without prior written permission you may not:
+- modify the App or distribute modified versions of it;
+- redistribute, re-upload, sell, rent or sublicense the App;
+- reverse engineer the App, except where applicable law allows it regardless
+  of this restriction.
+
+Third-party open source components included in the App remain under their own
+licenses, listed in the App under Settings > About. Nothing in this license
+limits your rights under those licenses.
+
+STASH VISION is an independent project and is not affiliated with or endorsed
+by the Stash developers.
+
+THE APP IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+TO THE EXTENT PERMITTED BY LAW, THE AUTHOR IS NOT LIABLE FOR ANY CLAIM, DAMAGES
+OR DATA LOSS ARISING FROM THE USE OF THE APP.
